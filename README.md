@@ -1,6 +1,6 @@
 # Tingting Irgen Gioro · Growth Portfolio
 
-**Live site: [itszhaott.github.io/portfolio-tingting](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/)**
+**Live site: [itszhaott.github.io/portfolio-tingting-irgen-gioro](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/)**
 
 Head of Growth, half marketer and half engineer. 7+ years turning attention into revenue across the US and Mexican markets: investor funnels, budget allocation, paid media, creator partnerships and launches.
 
@@ -16,17 +16,17 @@ Head of Growth, half marketer and half engineer. 7+ years turning attention into
 ## Case studies
 
 ### Growth
-- [Turning YouTube viewers into qualified investor calls](https://itszhaott.github.io/portfolio-tingting/ufund.html): UFUND, US real estate investment
-- [The measurement was lying: finding a true CAC](https://itszhaott.github.io/portfolio-tingting/evobike.html): Evobike, Mexico
-- [One founder, an AI sales team and a first test](https://itszhaott.github.io/portfolio-tingting/pixora.html): Pixora, my own agency
+- [Turning YouTube viewers into qualified investor calls](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/ufund.html): UFUND, US real estate investment
+- [The measurement was lying: finding a true CAC](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/evobike.html): Evobike, Mexico
+- [One founder, an AI sales team and a first test](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/pixora.html): Pixora, my own agency
 
 ### Marketing
-- [Paid ads across online and outdoor](https://itszhaott.github.io/portfolio-tingting/paid-ads.html)
-- [Creator and brand partnerships](https://itszhaott.github.io/portfolio-tingting/partnerships.html)
-- [Content that moves people](https://itszhaott.github.io/portfolio-tingting/content.html)
+- [Paid ads across online and outdoor](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/paid-ads.html)
+- [Creator and brand partnerships](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/partnerships.html)
+- [Content that moves people](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/content.html)
 
 ### GTM production
-- [vivo X500 series launch](https://itszhaott.github.io/portfolio-tingting/vivo-x500.html)
+- [vivo X500 series launch](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/vivo-x500.html)
 
 ## How this site was built
 
