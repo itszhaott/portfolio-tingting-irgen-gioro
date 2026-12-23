@@ -1,6 +1,6 @@
 # Tingting Irgen Gioro · Growth Portfolio
 
-**Live site: [itszhaott.github.io/portfolio-tingting](https://itszhaott.github.io/portfolio-tingting/)**
+**Live site: [itszhaott.github.io/portfolio-tingting](https://itszhaott.github.io/portfolio-tingting-irgen-gioro/)**
 
 Head of Growth, half marketer and half engineer. 7+ years turning attention into revenue across the US and Mexican markets: investor funnels, budget allocation, paid media, creator partnerships and launches.
 
