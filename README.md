@@ -1,4 +1,4 @@
-# Tingting Zhao · Growth Portfolio
+# Tingting Irgen Gioro · Growth Portfolio
 
 **Live site: [itszhaott.github.io/portfolio-tingting](https://itszhaott.github.io/portfolio-tingting/)**
 
